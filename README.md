@@ -1,4 +1,4 @@
-# Data file of the manuscript to estimate recent methane emissions and emissions intensity in China during 2019–2024.
+# Data file of the manuscript: Estimate methane emissions in China during 2019–2024.
 
 This repository provides data for the main figures in the manuscript *Satellite-based emissions estimate and recent policies indicate potential momentum toward China's methane mitigation goals*.
 
